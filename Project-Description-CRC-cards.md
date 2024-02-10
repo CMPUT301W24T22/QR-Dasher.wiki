@@ -9,6 +9,7 @@
 | Upload posters for visual information ||
 | Track real-time attendance using list of attendees||
 |See a map where users are checking in from |Map|
+| Maintains a track of all Organizers on Firebase||
 
 ## Attendee
 | Responsibilities | Collaborators |
