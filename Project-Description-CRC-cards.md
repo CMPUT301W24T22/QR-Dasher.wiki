@@ -9,9 +9,10 @@
 | Upload posters for visual information ||
 | Track real-time attendance using list of attendees||
 |See a map where users are checking in from |Map|
-##Attendee
-##Administrator
-##Event
-##QRCode
-##Notification
-##Map
+
+## Attendee
+## Administrator
+## Event
+## QRCode
+## Notification
+## Map
