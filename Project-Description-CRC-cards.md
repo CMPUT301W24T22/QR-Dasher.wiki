@@ -11,8 +11,25 @@
 |See a map where users are checking in from |Map|
 
 ## Attendee
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
+
 ## Administrator
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
+
 ## Event
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
+
 ## QRCode
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
+
 ## Notification
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
+
 ## Map
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
