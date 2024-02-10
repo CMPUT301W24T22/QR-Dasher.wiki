@@ -21,6 +21,10 @@
 ## Event
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
+| Lets an organizer create/manage an event| Organizer|
+| Lets an administrator browse/remove events| Administrator|
+| Allows linking an event with QR code | QRcode|
+| Maintains a list of attendees of an event| Attendee|
 
 ## QRCode
 | Responsibilities | Collaborators |
@@ -28,11 +32,14 @@
 | Generates a unique QR code for attendee check-ins for a particular event on demand of Organizer|Organizer|
 | Links QR code to the event description and event poster |Attendee|
 | Generates a QR code image that can be emailed/attached in documents ||
-| Saves the QR codes onto firebase||
+| Maintains all the existing QR codes on firebase database ||
 
 ## Notification
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
+|Provides important milestones updates to organizer|Organizer|
+|Lets organizer send a notification to the attendees|Attendee|
+
 
 ## Map
 | Responsibilities | Collaborators |
