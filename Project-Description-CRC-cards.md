@@ -1,4 +1,4 @@
-# Organizer
+# QR-Dasher
 ## Organizer
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
