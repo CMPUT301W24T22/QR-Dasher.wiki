@@ -25,6 +25,13 @@
 ## QRCode
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
+| Generates a unique QR code for attendee check-ins for a particular event on demand of Organizer|Organizer|
+| Links QR code to the event description and event poster |Attendee|
+| Generates a QR code image that can be emailed/attached in documents ||
+
+
+
+|Put the QRcode on firebase||
 
 ## Notification
 | Responsibilities | Collaborators |
