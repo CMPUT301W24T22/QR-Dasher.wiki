@@ -45,3 +45,56 @@
 ## Map
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
+
+# App Pages
+
+## QRScanner
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
+| Generate QR Code for Event | QRCode |
+|  | Events |
+| Select Actor Role | OrganizerView |
+|  | AttendeeView |
+|  | AdministratorView |
+
+## OrganizerView
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
+| Displays the List of Events | Events |
+| Create new Events | Events |
+| Upload an Event Poster | Events |
+| Displays the List of Attendees | Attendees |
+| Check how many times an Attendee Checked in | Attendees |
+| See Attendees on a map | Map |
+| Send Push Notifications to Attendees | Notifications |
+| Generate new Promotional QRCode | QRCode |
+| Reuse QRCode | QRCode |
+
+## AttendeeView
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
+| Upload a Profile picture | Attendee |
+| Remove Profile picture | Attendee |
+| Update Information | Attendee |
+| Recieve Notifications | Attendee |
+|  | Notifications |
+| View Event Details | Event |
+
+## AdministratorView
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
+| Remove Events | Events |
+|  | Organizer |
+| Remove Profiles | Attendee |
+| Remove Images | Events |
+| Browse Events | Events |
+|  | Organizer |
+| Browse Profiles | Attendee |
+| Browse Images | Events |
+
+##Promotional
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
+| Display Event Description and Poster | Events |
+
+
