@@ -48,14 +48,20 @@
 
 # App Pages
 
+## Home Screen
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
+| Select Role | Login Screen |
+|  | QRScanner |
+
+
 ## QRScanner
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
 | Generate QR Code for Event | QRCode |
-|  | Events |
-| Select Actor Role | OrganizerView |
-|  | AttendeeView |
-|  | AdministratorView |
+| Direct Attendee to Login/Profile | AttendeeView |
+| Display Event Promotion | Promotional |
+
 
 ## OrganizerView
 | Responsibilities | Collaborators |
