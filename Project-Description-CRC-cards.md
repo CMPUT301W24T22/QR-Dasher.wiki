@@ -14,6 +14,11 @@
 ## Attendee
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
+| Check into an event/scan the QR code| |
+| Personalize Experience (update/remove profile pictures)| |
+| Be able to update personal information| |
+| Recieve push notifications| |
+| View event details and announcements| | 
 
 ## Administrator
 | Responsibilities | Collaborators |
