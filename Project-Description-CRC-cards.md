@@ -92,7 +92,7 @@
 | Browse Profiles | Attendee |
 | Browse Images | Events |
 
-##Promotional
+## Promotional
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
 | Display Event Description and Poster | Events |
