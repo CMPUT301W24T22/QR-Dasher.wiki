@@ -8,7 +8,7 @@ Member attendance (github usernames):
 - [x] rishabh2727
 
 Discussion:
-First sat down with TA. Discussed what is expected of us in the project part 2 deliverables. Planned out who would work on the CRC cards and Storyboards sequence. 
+First sat down with TA. Discussed what is expected of us in the project part 2 deliverables. Planned out who would work on the CRC cards and Storyboards sequence. Set up a team discord for easier communication. 
 
 Goals:
 To be able to finish the deliverables a few days before the due date while not compromising with the quality. 
