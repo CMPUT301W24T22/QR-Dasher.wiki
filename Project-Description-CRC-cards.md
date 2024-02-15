@@ -3,7 +3,7 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Store Username |  |
-| Store Password |  |
+| Store Password | Login Screen |
 | Store User Role |  |
 | Connected to firebase database |  |
 
