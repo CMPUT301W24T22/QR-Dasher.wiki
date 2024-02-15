@@ -14,20 +14,19 @@
 ## Attendee
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-| Check into an event/scan the QR code| |
-| Personalize Experience (update/remove profile pictures)| |
+| Check into an event/scan the QR code| QRCode |
+| Personalize Experience (update/remove profile pictures)| AttendeeView |
 | Be able to update personal information| |
 | Recieve push notifications| |
-| View event details and announcements| | 
+| View event details and announcements| Event | 
 
 ## Administrator
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-| Remove Events| |
-| Remove profile and edit profile(remove image)| |
-| Browse events | |
-| Browse profiles | |
-| Browse images | |
+| Remove Events| Event |
+| Remove profile and edit profile(remove image)| Attendee |
+| Browse events and profile details | |
+
  
 ## Event
 | Responsibilities | Collaborators |
