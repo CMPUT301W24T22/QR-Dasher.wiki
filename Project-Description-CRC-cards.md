@@ -57,6 +57,7 @@
 | -------------    | ------------- |
 | Login User Based on Role | User |
 | Sign Up User Based on Role |  |
+| Directs Attendees to QRScanner | QRScanner |
 
 ## QRScanner
 | Responsibilities | Collaborators |
