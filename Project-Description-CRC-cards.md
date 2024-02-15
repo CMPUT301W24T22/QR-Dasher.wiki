@@ -54,7 +54,9 @@
 
 ## Map
 | Responsibilities | Collaborators |
-| -------------    | ------------- |
+| ------------- | ------------- |
+| Display the Map of Attendees | Attendees |
+|  | OrganizerView |
 
 # App Pages
 
