@@ -5,6 +5,7 @@
 | Store Username |  |
 | Store Password |  |
 | Store User Role |  |
+| Connected to firebase database |  |
 
 ## AttendeeProfile
 | Responsibilities | Collaborators |
@@ -12,6 +13,7 @@
 | Store Attendee Name |  |
 | Store Attendee Contact Information |  |
 | Store Attendee Profile Name |  |
+| Connected to firebase database |  |
 
 ## Event
 | Responsibilities | Collaborators |
@@ -19,13 +21,14 @@
 | Lets an organizer create/manage an event| OrganizerView |
 | Lets an administrator browse/remove events| AdministratorView |
 | Allows linking an event with QR code | QRcode |
-| Maintains a list of attendees of an event| Attendee |
+| Maintains a list of attendees of an event| User |
+| Connected to firebase database |  |
 
 ## QRCode
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-| Generates a unique QR code for attendee check-ins for a particular event on demand of Organizer|Organizer|
-| Links QR code to the event description and event poster |Attendee|
+| Generates a unique QR code for attendee check-ins for a particular event on demand of Organizer| OrganizerView |
+| Links QR code to the event description and event poster | Events |
 | Generates a QR code image that can be emailed/attached in documents ||
 | Maintains all the existing QR codes on firebase database ||
 
@@ -43,12 +46,17 @@
 |  | OrganizerView |
 
 
-## Home Screen
+## HomeScreen
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-| Select Role | Login Screen |
+| Select Role | LoginScreen |
 |  | QRScanner |
 
+## LoginScreen
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
+| Login User Based on Role | User |
+| Sign Up User Based on Role |  |
 
 ## QRScanner
 | Responsibilities | Collaborators |
