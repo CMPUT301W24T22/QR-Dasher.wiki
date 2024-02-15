@@ -32,10 +32,10 @@
 ## Event
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-| Lets an organizer create/manage an event| Organizer|
-| Lets an administrator browse/remove events| Administrator|
-| Allows linking an event with QR code | QRcode|
-| Maintains a list of attendees of an event| Attendee|
+| Lets an organizer create/manage an event| Organizer |
+| Lets an administrator browse/remove events| Administrator |
+| Allows linking an event with QR code | QRcode |
+| Maintains a list of attendees of an event| Attendee |
 
 ## QRCode
 | Responsibilities | Collaborators |
