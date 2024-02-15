@@ -23,7 +23,12 @@
 ## Administrator
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-
+| Remove Events| |
+| Remove profile and edit profile(remove image)| |
+| Browse events | |
+| Browse profiles | |
+| Browse images | |
+ 
 ## Event
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
