@@ -17,7 +17,7 @@ To be able to finish the deliverables a few days before the due date while not c
 ## In Lab Meeting
 Member attendance (github usernames):
 - [x] jchhabr1
-- [] saipranav1512
+- [ ] saipranav1512
 - [x] rithwikkb
 - [x] Jastegh
 - [x] jassidaksingh
