@@ -60,18 +60,27 @@
 | Display Event Promotion | Promotional |
 
 
-## OrganizerView
+## OrganizerEventsView
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
 | Displays the List of Events | Events |
 | Create new Events | Events |
 | Upload an Event Poster | Events |
+
+
+## OrganizerAttendeesView
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
 | Displays the List of Attendees | Attendees |
 | Check how many times an Attendee Checked in | Attendees |
 | See Attendees on a map | Map |
 | Send Push Notifications to Attendees | Notifications |
 | Generate new Promotional QRCode | QRCode |
 | Reuse QRCode | QRCode |
+
+
+
+
 
 ## AttendeeView
 | Responsibilities | Collaborators |
