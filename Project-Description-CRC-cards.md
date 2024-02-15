@@ -72,23 +72,19 @@
 ## OrganizerAttendeesView
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-| Displays the List of Attendees | Attendees |
-| Check how many times an Attendee Checked in | Attendees |
+| Displays the List of Attendees | AttendeeProfiles |
+| Check how many times an Attendee Checked in | QRCode |
 | See Attendees on a map | Map |
 | Send Push Notifications to Attendees | Notifications |
-
-
-
-
 
 
 ## AttendeeView
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-| Upload a Profile picture | Attendee |
-| Remove Profile picture | Attendee |
-| Update Information | Attendee |
-| Recieve Notifications | Attendee |
+| Upload a Profile picture | AttendeeProfile |
+| Remove Profile picture | AttendeeProfile |
+| Update Information | AttendeeProfile |
+| Recieve Notifications | AttendeeProfile |
 |  | Notifications |
 | View Event Details | Event |
 
@@ -97,11 +93,10 @@
 | -------------    | ------------- |
 | Remove Events | Events |
 |  | Organizer |
-| Remove Profiles | Attendee |
+| Remove Profiles | AttendeeProfile |
 | Remove Images | Events |
 | Browse Events | Events |
-|  | Organizer |
-| Browse Profiles | Attendee |
+| Browse Profiles | AttendeeProfiles |
 | Browse Images | Events |
 
 ## Promotional
