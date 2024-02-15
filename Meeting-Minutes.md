@@ -12,3 +12,31 @@ First sat down with TA. Discussed what is expected of us in the project part 2 d
 
 Goals:
 To be able to finish the deliverables a few days before the due date while not compromising with the quality. 
+
+# February 14, 2024
+## In Lab Meeting
+Member attendance (github usernames):
+- [x] jchhabr1
+- [] saipranav1512
+- [x] rithwikkb
+- [x] Jastegh
+- [x] jassidaksingh
+- [x] rishabh2727
+
+Discussion:
+Discussed plans with TA and got feedback on how to proceed.
+
+Goals:
+To finish storyboard sequences and update CRC cards to reflect changes made on storyboard.
+
+## Online Meeting
+Member attendance (github usernames):
+- [x] jchhabr1
+- [x] saipranav1512
+- [x] rithwikkb
+- [x] Jastegh
+- [x] jassidaksingh
+- [x] rishabh2727
+
+Discussion:
+Finished CRC Cards and updated each user story with risk level and estimated size labels. Finished Storyboard sequences and discussed how to proceed forward with coding the app.
