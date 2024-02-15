@@ -1,5 +1,15 @@
 # Welcome to the QR-Dasher wiki!
 
+## Group Members
+| ccid | Github Username|
+| ------------- | ------------- |
+| jchhabr1 | jaz404|
+| saiprana | saipranav1512 |
+| korukond | rithwikkb |
+| jastegh | Jastegh |
+| jassidak | jassidaksingh |
+| rmehra1 | rishabh2727 |
+
 ## Project Part 1 Deliverables
 
 ## Project Part 2 Deliverables
