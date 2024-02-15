@@ -1,4 +1,3 @@
-# Abstract Classes
 
 ## User
 | Responsibilities | Collaborators |
@@ -43,7 +42,6 @@
 | Display the Map of Attendees | Attendees |
 |  | OrganizerView |
 
-# App Pages
 
 ## Home Screen
 | Responsibilities | Collaborators |
