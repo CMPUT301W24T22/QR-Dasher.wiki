@@ -1,7 +1,7 @@
 ## Organizer
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-| Create a new event| Events|
+| Store Organizer's Events | Events|
 | Generate a unique QR code based on the event (or reuse existing QR codes) and have the ability to email or update other documents with the QR code| QRCode|
 |Create a new event and generate a unique promotion QR code that links to the event description and event poster in the app||
 | Be able to view list of attendees and see how many times an attendee has checked into an event | Attendees|
