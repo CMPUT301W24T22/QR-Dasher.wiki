@@ -66,7 +66,8 @@
 | Displays the List of Events | Events |
 | Create new Events | Events |
 | Upload an Event Poster | Events |
-
+| Generate new Promotional QRCode | QRCode |
+| Reuse QRCode | QRCode |
 
 ## OrganizerAttendeesView
 | Responsibilities | Collaborators |
@@ -75,8 +76,7 @@
 | Check how many times an Attendee Checked in | Attendees |
 | See Attendees on a map | Map |
 | Send Push Notifications to Attendees | Notifications |
-| Generate new Promotional QRCode | QRCode |
-| Reuse QRCode | QRCode |
+
 
 
 
