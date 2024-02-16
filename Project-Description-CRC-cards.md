@@ -2,9 +2,7 @@
 ## User
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Store Username |  |
-| Store Password | Login Screen |
-| Store User Role |  |
+| Store Name |  |
 | Connected to firebase database |  |
 
 ## AttendeeProfile
@@ -49,15 +47,10 @@
 ## HomeScreen
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-| Select Role | LoginScreen |
+| Select Role | OrganizerView |
+|  | AttendeeView |
 |  | QRScanner |
 
-## LoginScreen
-| Responsibilities | Collaborators |
-| -------------    | ------------- |
-| Login User Based on Role | User |
-| Sign Up User Based on Role |  |
-| Directs Attendees to QRScanner | QRScanner |
 
 ## QRScanner
 | Responsibilities | Collaborators |
