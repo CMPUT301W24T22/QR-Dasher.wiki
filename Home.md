@@ -15,6 +15,7 @@
 ## Project Part 2 Deliverables
 + [CRC Cards](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/Project-Description-CRC-cards)
 + [Product Backlog](https://github.com/orgs/CMPUT301W24T22/projects/3)
-+ [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/Story-Board-Sequence)
++ [Storyboard Sequences](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/Story-Board-Sequence)
++ [User Interface Mockups]()
 
 
