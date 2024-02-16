@@ -1,1 +1,2 @@
 ![Slice 1](https://github.com/CMPUT301W24T22/QR-Dasher/assets/115124290/4b849f2e-8a2a-46e9-b638-a63f1d1859de)
++ [Figma Link](https://www.figma.com/file/xugWRouwfDCzgiwMZGgqK6/UI-Mockups?type=design&node-id=0-1&mode=design&t=z7iMa5i88zinaWUK-0)
