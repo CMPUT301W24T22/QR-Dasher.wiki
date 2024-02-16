@@ -3,12 +3,13 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Store Name |  |
+| Store User Location | Map |
 | Connected to firebase database |  |
 
 ## AttendeeProfile
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Store Attendee Name |  |
+| Store Attendee Name | AttendeeView |
 | Store Attendee Contact Information |  |
 | Store Attendee Profile Name |  |
 | Connected to firebase database |  |
@@ -16,7 +17,7 @@
 ## Event
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-| Lets an organizer create/manage an event| OrganizerView |
+| Lets an organizer create/manage an event| OrganizerEventsView |
 | Lets an administrator browse/remove events| AdministratorView |
 | Allows linking an event with QR code | QRcode |
 | Maintains a list of attendees of an event| User |
@@ -25,7 +26,7 @@
 ## QRCode
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-| Generates a unique QR code for attendee check-ins for a particular event on demand of Organizer| OrganizerView |
+| Generates a unique QR code for attendee check-ins for a particular event on demand of Organizer| OrganizerEventsView |
 | Links QR code to the event description and event poster | Events |
 | Generates a QR code image that can be emailed/attached in documents ||
 | Maintains all the existing QR codes on firebase database ||
@@ -33,24 +34,23 @@
 ## Notification
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-|Provides important milestones updates to organizer|Organizer|
-|Lets organizer send a notification to the attendees|Attendee|
+|Provides important milestones updates to organizer| User |
+|Lets organizer send a notification to the attendees| AttendeeView |
 
 
 ## Map
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Display the Map of Attendees | Attendees |
-|  | OrganizerView |
+| Display the Map of Attendees | User |
+|  | OrganizerAttendeesView |
 
 
 ## HomeScreen
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-| Select Role | OrganizerView |
+| Enter Profile Details | OrganizerAttendeesView |
+| Select Role | OrganizerEventsView |
 |  | AttendeeView |
-|  | QRScanner |
-
 
 ## QRScanner
 | Responsibilities | Collaborators |
@@ -81,12 +81,13 @@
 ## AttendeeView
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
-| Upload a Profile picture | AttendeeProfile |
+| Update/Upload a Profile picture | AttendeeProfile |
 | Remove Profile picture | AttendeeProfile |
 | Update Information | AttendeeProfile |
-| Recieve Notifications | AttendeeProfile |
-|  | Notifications |
+| Recieve and View Notifications | AttendeeProfile |
+| Check into Event | Notifications |
 | View Event Details | Event |
+|  | QRScanner |
 
 ## AdministratorView
 | Responsibilities | Collaborators |
