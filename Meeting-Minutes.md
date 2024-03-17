@@ -118,7 +118,8 @@ Member attendance (github usernames):
 - [x] rishabh2727
 
 Discussion:
-xxxxxxxxx
+Gave the the Demo for Project Part 3 to the TA and discussed few things we can improve on for Project part 4.
+
 
 
 # March 16, 2024 - Online Meeting
