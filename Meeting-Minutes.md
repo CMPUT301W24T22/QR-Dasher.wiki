@@ -46,7 +46,7 @@ Finished CRC Cards and updated each user story with risk level and estimated siz
 # February 18, 2024 - Online Meeting
 Member attendance (github usernames):
 - [x] jchhabr1
-- [ ] saipranav1512
+- [x] saipranav1512
 - [x] rithwikkb
 - [x] Jastegh
 - [x] jassidaksingh
@@ -62,7 +62,7 @@ To complete all the important and necessary Organizer and Attendee user stories 
 # February 28, 2024 - In Lab Meeting
 Member attendance (github usernames):
 - [x] jchhabr1
-- [ ] saipranav1512
+- [x] saipranav1512
 - [x] rithwikkb
 - [x] Jastegh
 - [x] jassidaksingh
@@ -80,7 +80,7 @@ To be able to finish the deliverables a few days before the due date.
 # March 2, 2024 - Online Meeting
 Member attendance (github usernames):
 - [x] jchhabr1
-- [ ] saipranav1512
+- [x] saipranav1512
 - [x] rithwikkb
 - [x] Jastegh
 - [x] jassidaksingh
@@ -132,7 +132,7 @@ Scheduled the Online meeting for 16th March, to discuss and divide responsibilit
 # March 16, 2024 - Online Meeting
 Member attendance (github usernames):
 - [x] jchhabr1
-- [ ] saipranav1512
+- [x] saipranav1512
 - [x] rithwikkb
 - [x] Jastegh
 - [x] jassidaksingh
