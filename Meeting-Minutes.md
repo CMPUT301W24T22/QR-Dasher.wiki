@@ -43,9 +43,59 @@ Finished CRC Cards and updated each user story with risk level and estimated siz
 
 
 
+# February 18, 2024
+## In Lab Meeting
+Member attendance (github usernames):
+- [x] jchhabr1
+- [ ] saipranav1512
+- [x] rithwikkb
+- [x] Jastegh
+- [x] jassidaksingh
+- [x] rishabh2727
 
-# March 8, 2024
-## Online Meeting
+Discussion:
+started working on the 3rd part
+xxxxxxxxxxx
+
+Goals:
+xxxxxxxxxxxx
+
+# February 28, 2024 - In Lab Meeting
+Member attendance (github usernames):
+- [x] jchhabr1
+- [ ] saipranav1512
+- [x] rithwikkb
+- [x] Jastegh
+- [x] jassidaksingh
+- [x] rishabh2727
+
+Discussion:
+xxxxxxxxxxxx
+
+Goals:
+xxxxxxx
+
+
+# March 2, 2024 - Online Meeting
+Member attendance (github usernames):
+- [x] jchhabr1
+- [ ] saipranav1512
+- [x] rithwikkb
+- [x] Jastegh
+- [x] jassidaksingh
+- [x] rishabh2727
+
+Discussion:
+xxxxxxxxxxxx
+
+Goals:
+xxxxxxx
+
+
+
+
+
+# March 8, 2024 - Online Meeting
 Member attendance (github usernames):
 - [x] jchhabr1
 - [x] saipranav1512
@@ -55,4 +105,4 @@ Member attendance (github usernames):
 - [x] rishabh2727
 
 Discussion:
-Finished updating the UML and fixed the last few bugs.
+Finished updating the UML and fixed the last few bugs to make the project submission ready for Half-Way Checkpoint.
