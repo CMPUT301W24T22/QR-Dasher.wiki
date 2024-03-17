@@ -40,3 +40,19 @@ Member attendance (github usernames):
 
 Discussion:
 Finished CRC Cards and updated each user story with risk level and estimated size labels. Finished Storyboard sequences and discussed how to proceed forward with coding the app.
+
+
+
+
+# March 8, 2024
+## Online Meeting
+Member attendance (github usernames):
+- [x] jchhabr1
+- [x] saipranav1512
+- [x] rithwikkb
+- [x] Jastegh
+- [x] jassidaksingh
+- [x] rishabh2727
+
+Discussion:
+Finished updating the UML and fixed the last few bugs.
