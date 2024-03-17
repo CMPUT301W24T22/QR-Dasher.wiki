@@ -53,11 +53,11 @@ Member attendance (github usernames):
 - [x] rishabh2727
 
 Discussion:
-started working on the 3rd part, discussed responsibilities
-xxxxxxxxxxx
+Discussed what all tasks we have to complete before the Half Way checkpoint and divided responsibilities.
 
 Goals:
-xxxxxxxxxxxx
+To complete all the important and necessary Organizer and Attendee user stories required for the app to function.
+
 
 # February 28, 2024 - In Lab Meeting
 Member attendance (github usernames):
@@ -69,10 +69,9 @@ Member attendance (github usernames):
 - [x] rishabh2727
 
 Discussion:
-xxxxxxxxxxxx
+Updated the TA about our status, and got feedback on how to proceed.
 
-Goals:
-xxxxxxx
+
 
 
 # March 2, 2024 - Online Meeting
@@ -85,11 +84,10 @@ Member attendance (github usernames):
 - [x] rishabh2727
 
 Discussion:
-xxxxxxxxxxxx
+All group members updated each other on their work status- what they have done and what tasks are left to do before the Part 3 deadline.
 
 Goals:
-xxxxxxx
-
+To finish all the tasks for Project part 3 on and scheduled a meeting on the 8th March to make sure the project is submission ready for Part 3.
 
 
 
@@ -120,6 +118,9 @@ Member attendance (github usernames):
 Discussion:
 Gave the the Demo for Project Part 3 to the TA and discussed few things we can improve on for Project part 4.
 
+Goals:
+Scheduled the Online meeting for 16th March, to discuss and divide responsibilities for Part 4.
+
 
 
 # March 16, 2024 - Online Meeting
@@ -132,8 +133,8 @@ Member attendance (github usernames):
 - [x] rishabh2727
 
 Discussion:
-Discussed responsibilities for part 4
-xxxxxxxxxxxx
+Discussed the feedback given by the TA on Project Part 3 and divide the tasks and responsibilities for Part 4.
+
 
 Goals:
-xxxxxxx
+To complete all the remaining tasks before the lab meeting on the 27th March and get feedback.
