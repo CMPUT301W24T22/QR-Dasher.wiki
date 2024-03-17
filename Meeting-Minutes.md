@@ -71,6 +71,9 @@ Member attendance (github usernames):
 Discussion:
 Updated the TA about our status, and got feedback on how to proceed.
 
+Goals:  
+To be able to finish the deliverables a few days before the due date.
+
 
 
 
@@ -103,6 +106,9 @@ Member attendance (github usernames):
 
 Discussion:
 Finished updating the UML and fixed the last few bugs to make the project submission ready for Half-Way Checkpoint.
+
+Goals:
+To update the Github repository with final changes for Half-Way checkpoint submission.
 
 
 
