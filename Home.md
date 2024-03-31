@@ -21,20 +21,22 @@
 
 ## Project Part 3 -- Half-Way Checkpoint
 + [Code Base of Prototype]
++ [Code Documentation]
++ [Test Cases]
 + [Product Backlog]
 + [Storyboard Sequences]
 + [User Interface Mockups]
-+ [UML]
++ [Object-Oriented Design(UML)]
 + [Sprint Planning and Reviews]
 
 
 
 ## Project Part 4 -- Full Checkpoint
 + [Code Base of Prototype]
++ [Code Documentation]
++ [Test Cases]
 + [Product Backlog]
 + [Storyboard Sequences]
 + [User Interface Mockups]
-+ [UML]
++ [Object-Oriented Design(UML)]
 + [Sprint Planning and Reviews]
-
-
