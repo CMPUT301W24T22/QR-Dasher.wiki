@@ -12,10 +12,29 @@
 
 ## Project Part 1 Deliverables
 
-## Project Part 2 Deliverables
+## Project Part 2 -- Preparation
 + [CRC Cards](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/Project-Description-CRC-cards)
 + [Product Backlog](https://github.com/orgs/CMPUT301W24T22/projects/3)
 + [Storyboard Sequences](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/Story-Board-Sequence)
 + [User Interface Mockups](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/User-Interface-Mockups)
+
+
+## Project Part 3 -- Half-Way Checkpoint
++ [Code Base of Prototype]
++ [Product Backlog]
++ [Storyboard Sequences]
++ [User Interface Mockups]
++ [UML]
++ [Sprint Planning and Reviews]
+
+
+
+## Project Part 4 -- Full Checkpoint
++ [Code Base of Prototype]
++ [Product Backlog]
++ [Storyboard Sequences]
++ [User Interface Mockups]
++ [UML]
++ [Sprint Planning and Reviews]
 
 
