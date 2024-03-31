@@ -141,6 +141,21 @@ Member attendance (github usernames):
 Discussion:
 Discussed the feedback given by the TA on Project Part 3 and divide the tasks and responsibilities for Part 4.
 
+Goals:
+To complete all the major remaining tasks before the lab meeting on the 27th March and get feedback from the TA.
+
+
+# March 27, 2024 - In Lab Meeting
+Member attendance (github usernames):
+- [x] jchhabr1
+- [x] saipranav1512
+- [x] rithwikkb
+- [x] Jastegh
+- [x] jassidaksingh
+- [x] rishabh2727
+
+Discussion:
+All group members updated the TA on what work they have done since the last meeting, what they are currently working on and asked questions.
 
 Goals:
-To complete all the remaining tasks before the lab meeting on the 27th March and get feedback.
+To complete the project before the next meeting and start working on updating other Deliverables such as UML and sequence diagrams.
