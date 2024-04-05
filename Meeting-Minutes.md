@@ -170,45 +170,45 @@ To complete the project before the next meeting and start working on updating ot
 - [] rishabh2727
 
 Discussion and goals (division of final tasks): 
-While making test cases, make sure to put java docs in the classes you are assigned
-check if we want java docs in functions
+`While making test cases, make sure to put java docs in the classes you are assigned`
+`check if we want java docs in functions`
 
-Attendee > rishabh
-BrowseEvents > Jassidak
-CreateEventOrganizer > Jaspreet
-DateTime (delete)
-EditProfile > risabh
-Event > Jaspreet
+`Attendee > rishabh`
+`BrowseEvents > Jassidak`
+`CreateEventOrganizer > Jaspreet`
+`DateTime (delete)`
+`EditProfile > risabh`
+`Event > Jaspreet`
 
-EventAdapter
+`EventAdapter`
 
-EventDetails > Jassidak
-EventSignUpPage > Jaspreet
-HomePage > rishabh
-ImageUploadFragment
-Notifications > Jastegh
-Organizer > Jastegh
-Picture > Jassidak
-QRcode > Jaspreet
-reuseQRcodes > Jaspreet
-RolePage > Rishabh
-ScanQR > Jastegh
-SendNotication > Jastegh
-ShareQRFragment > Jaspreet
-User > Jassidak
+`EventDetails > Jassidak`
+`EventSignUpPage > Jaspreet`
+`HomePage > rishabh`
+`ImageUploadFragment`
+`Notifications > Jastegh`
+`Organizer > Jastegh`
+`Picture > Jassidak`
+`QRcode > Jaspreet`
+`reuseQRcodes > Jaspreet`
+`RolePage > Rishabh`
+`ScanQR > Jastegh`
+`SendNotication > Jastegh`
+`ShareQRFragment > Jaspreet`
+`User > Jassidak`
 
-geolocation (all classes) > Rithwik
-Admin (all classes) > Sai
-UML > Sai
+`geolocation (all classes) > Rithwik`
+`Admin (all classes) > Sai`
+`UML > Sai`
 
-CRC cards > jaspreet
-Storyboard, User interface > Jassidak, Rishabh
-Remaining user stories:
+`CRC cards > jaspreet`
+`Storyboard, User interface > Jassidak, Rishabh`
+`Remaining user stories:`
 
-Geolocation > Rithwik
-ReuseQR code > Jaspreet
-Fixing no login/signup (generating userid) > Sai
-Real time attendance, alerts > Rishabh
-Times a user has checked in > Jassidak
-deadline to finish user stories> Friday
-deadline to do tests > Saturday
+`Geolocation > Rithwik`
+`ReuseQR code > Jaspreet`
+`Fixing no login/signup (generating userid) > Sai`
+`Real time attendance, alerts > Rishabh`
+`Times a user has checked in > Jassidak`
+`deadline to finish user stories> Friday`
+`deadline to do tests > Saturday`
