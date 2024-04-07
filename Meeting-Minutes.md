@@ -161,17 +161,53 @@ Goals:
 To complete the project before the next meeting and start working on updating other Deliverables such as UML and sequence diagrams.
 
 
-# April 4, 2024 - Discord meeting
+# April 3, 2024 - In Lab Meeting
+Member attendance (github usernames):
 - [x] jchhabr1
 - [x] saipranav1512
 - [x] rithwikkb
 - [x] Jastegh
 - [x] jassidaksingh
-- [] rishabh2727
+- [x] rishabh2727
 
-Discussion and goals (division of final tasks): 
-`While making test cases, make sure to put java docs in the classes you are assigned`
-`check if we want java docs in functions`
+Discussion:
+Last In lab meeting with the TA all group members updated the TA on what work they have done since the last meeting, and what all user stories are left in the project and got feedback.
+
+Goals:
+To complete the project by the weekend and scheduled a demo with the TA before the actual project demo in front of the professors so that we can practice the demo. 
+
+
+# April 4, 2024 - Online meeting
+- [x] jchhabr1
+- [x] saipranav1512
+- [x] rithwikkb
+- [x] Jastegh
+- [x] jassidaksingh
+- [x] rishabh2727
+
+Discussion: 
+Discussed that everyone start working on Unit and Intent tests and add JavaDocs for the classes and methods that you are working on.
+
+Goals:
+
+
+
+# April 7, 2024 - Online Meeting
+Member attendance (github usernames):
+- [x] jchhabr1
+- [x] saipranav1512
+- [x] rithwikkb
+- [x] Jastegh
+- [x] jassidaksingh
+- [x] rishabh2727
+
+Discussion:
+Merged the final changes into main. Tested all the user stories of the project and made sure everything is working as expected. Fixed few minor issues that we noticed.
+
+Goals:
+Complete the test and UML by today and prepare the backup demo video.
+
+
 
 `Attendee > rishabh`
 `BrowseEvents > Jassidak`
