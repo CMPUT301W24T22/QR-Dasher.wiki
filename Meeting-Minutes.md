@@ -189,6 +189,7 @@ Discussion:
 Discussed that everyone start working on Unit and Intent tests and add JavaDocs for the classes and methods that you are working on.
 
 Goals:
+After completing you User Stories, resolve the conflicts and merge the code into main. 
 
 
 
