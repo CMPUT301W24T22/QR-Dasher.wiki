@@ -162,3 +162,116 @@
 | -------------    | ------------- |
 | Displays a map | EventDetails |
 | Displays a pointer to the attendee | User |
+
+
+## BrowseEvents
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Allows attendee to broswe through events | Attendee |
+| Allows them to click and sign up for an event | EventSignUpPage |
+|  | Event |
+|Only Displays those which user has not signed/checked into | User |
+|Only displays events which are in future  | DateTime| 
+
+## CheckAnnoucements
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Displays all the annoucements made by the organizer to attendees | EventSignUpPage |
+| Displays a listview  | Attendee |
+|  | Organizer |
+|  | User |
+|  | Event|
+
+## CreateEventOrganizer
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Creates an event for a user | User |
+| Generates QR codes for attendee, promotional   | QRCode |
+| Generates a random event ID | Event |
+| Uploads the event onto firebase |  |
+| Allows uploading poster | ImageUploadFragment|
+| Allows reusing a QR code| ScanQR|
+| Allows setting maximum attendee||
+| Allows setting a date and time for the event |DateTime|
+| |Organizer|
+
+## DateTime
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Allows formatting date and time | Event |
+| Gets the current date and time | BrowseEvents |
+|  | CreateEventOrganizer |
+|  | Event|
+
+
+## EditProfile
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Allows guest to create a profile for the first time | Attendee |
+| Auto generates a profile picture if no profile picture is uploaded |  |
+| Allows uploading/deleting profile picture | ImageUploadFragment |
+| Allows users to change thier name/email/homepage information | User|
+
+
+
+## EventDetails
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Allows organizer to see details of an event | Organizer |
+| Displays list of attendees and signed up users | User |
+| Allows sending notifications | Notifications |
+| Allows sending annocements | SendAnnouncement|
+| Can view Attendee QR and generate Promotional QR | QRCode|
+| Organizer can see a map where users are checking in from|MapsActivty|
+| Also shows milestones, realtime attendance ||
+||AdminUserProfile|
+
+## EventSignUpPage
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Allows users to see an event and sign up for them | BrowseEvents |
+| Displays event poster | |
+| Displays event time, event Details|DateTime|
+| Also acts as EventPage for signedup/checkedin attendees | Attendees |
+| Allows receiving annocements |CheckAnnouncement|
+
+## HomePage
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Creates a profile for the user | User |
+| Allows skipping signup for guest login | Attendee |
+| Allows uploading profile picture | imageUploadFragment |
+| Allows enabling/disabling geolocation | MapsActivity|
+
+## ImageUploadFragment
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Allows users to upload profile picture | User |
+| Allows organizer to upload poster | Organizer |
+
+## ListAdapter
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Displays a list with images |  |
+| Used for displaying events on organizer dashboard | Organizer |
+| Used for displaying users and events in admin dashboard| Notifications |
+| Displays list of events in browse events|BrowseEvents|
+
+## Notification
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Allows Organizer to send a notification to attendees | Organizer |
+| Notifications are recieved by the attendees | Attendee |
+| Creates a token for the user | MyFirebaseMessagingService|
+||EventDetails|
+
+## Organizer
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Displays list of created events | Event |
+| Allows creation of new events | CreateEventOrganizer |
+| Can view more details of event by selecting | EventDetails|
+||ListAdapter|
+
+
+
