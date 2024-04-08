@@ -264,6 +264,7 @@
 | Notifications are recieved by the attendees | Attendee |
 | Creates a token for the user | MyFirebaseMessagingService|
 ||EventDetails|
+||SendNotification|
 
 ## Organizer
 | Responsibilities | Collaborators |
