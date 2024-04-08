@@ -36,4 +36,5 @@
 + [Object-Oriented Design(UML)](https://github.com/CMPUT301W24T22/QR-Dasher/blob/main/doc/UML%20Diagram%20Part%204%20Final.png)
 + [CRC Cards](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/Project-Description-CRC-cards)
 + [Sprint Planning and Reviews](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/Meeting-Minutes)
++ [Test Cases](https://github.com/CMPUT301W24T22/QR-Dasher/tree/main/app/src)
 + [Demo Video](https://github.com/CMPUT301W24T22/QR-Dasher/blob/main/App%20Demo%20Video.mp4)
