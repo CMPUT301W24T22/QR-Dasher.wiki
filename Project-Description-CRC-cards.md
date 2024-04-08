@@ -246,7 +246,7 @@
 ## ImageUploadFragment
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Allows users to upload profile picture | User |
+| Allows users to upload profile picture | HomePage |
 | Allows organizer to upload poster | Organizer |
 
 ## ListAdapter
