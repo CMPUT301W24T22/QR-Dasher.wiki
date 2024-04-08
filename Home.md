@@ -21,7 +21,6 @@
 
 ## Project Part 3 -- Half-Way Checkpoint
 + [Code Base of Prototype](https://github.com/CMPUT301W24T22/QR-Dasher)
-+ [Code Documentation]
 + [Product Backlog](https://github.com/orgs/CMPUT301W24T22/projects/3)
 + [Storyboard Sequences](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/Story-Board-Sequence)
 + [User Interface Mockups](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/User-Interface-Mockups-%E2%80%90-Part-3)
@@ -31,7 +30,6 @@
 
 ## Project Part 4 -- Full Checkpoint
 + [Code Base of Prototype](https://github.com/CMPUT301W24T22/QR-Dasher)
-+ [Code Documentation]
 + [Product Backlog](https://github.com/orgs/CMPUT301W24T22/projects/3)
 + [Storyboard Sequences](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/Story-Board-Sequence-%E2%80%90-part-4)
 + [User Interface Mockups](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/User-Interface-Mockups-%E2%80%90-Part-4)
