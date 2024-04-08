@@ -239,9 +239,9 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Creates a profile for the user | User |
-| Allows skipping signup for guest login | Attendee |
-| Allows uploading profile picture | imageUploadFragment |
-| Allows enabling/disabling geolocation | MapsActivity|
+| Allows skipping signup for guest login | RolePage |
+| Allows uploading profile picture | ImageUploadFragment |
+| Allows enabling/disabling geolocation |  |
 
 ## ImageUploadFragment
 | Responsibilities | Collaborators |
