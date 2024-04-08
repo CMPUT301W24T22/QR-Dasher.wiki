@@ -36,8 +36,8 @@
 + [Code Documentation]
 + [Test Cases]
 + [Product Backlog]
-+ [Storyboard Sequences]
-+ [User Interface Mockups]
++ [Storyboard Sequences](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/Story-Board-Sequence)
++ [User Interface Mockups](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/User-Interface-Mockups)
 + [Object-Oriented Design(UML)] 
 + [CRC Cards](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/Project-Description-CRC-cards)
 + [Sprint Planning and Reviews]
