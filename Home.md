@@ -25,7 +25,7 @@
 + [Test Cases]
 + [Product Backlog](https://github.com/orgs/CMPUT301W24T22/projects/3)
 + [Storyboard Sequences](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/Story-Board-Sequence)
-+ [User Interface Mockups](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/User-Interface-Mockups)
++ [User Interface Mockups](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/User-Interface-Mockups-%E2%80%90-Part-3)
 + [Object-Oriented Design(UML)](https://github.com/CMPUT301W24T22/QR-Dasher/blob/main/doc/UML%20Diagram%20Part%203.jpg)
 + [Sprint Planning and Reviews]
 
