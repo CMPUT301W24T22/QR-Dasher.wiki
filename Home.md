@@ -26,7 +26,7 @@
 + [Product Backlog]
 + [Storyboard Sequences]
 + [User Interface Mockups]
-+ [Object-Oriented Design(UML)]
++ [Object-Oriented Design(UML)](https://github.com/CMPUT301W24T22/QR-Dasher/blob/main/doc/UML%20Diagram%20Part%203.jpg)
 + [Sprint Planning and Reviews]
 
 
