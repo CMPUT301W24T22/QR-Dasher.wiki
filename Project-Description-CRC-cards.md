@@ -80,8 +80,10 @@
 | Responsibilities | Collaborators |
 | -------------    | ------------- |
 | Displays a user's details for an admin | AdminUserList |
-| Deletes a user's profile picture | AdminUserEventFragment |
-| Deletes a user | User |
+| Allows admin to delete a user's profile picture | AdminUserEventFragment |
+| Allows admin to delete a user | User |
+|  | EventDetails |
+
 
 ## AdminPinFragment
 | Responsibilities | Collaborators |
@@ -149,4 +151,14 @@
 |  | EventDetails |
 |  | CreateEventOrganizer |
 
+## MyFirebaseMessagingService
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
+| Fetches the user token from firebase | SendNotification |
+| Allows the organizer to send notifications to the attendees | User |
 
+## MapsActivity
+| Responsibilities | Collaborators |
+| -------------    | ------------- |
+| Displays a map | EventDetails |
+| Displays a pointer to the attendee | User |
