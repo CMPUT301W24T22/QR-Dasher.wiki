@@ -38,5 +38,6 @@
 + [Product Backlog]
 + [Storyboard Sequences]
 + [User Interface Mockups]
-+ [Object-Oriented Design(UML)]
++ [Object-Oriented Design(UML)] 
++ [CRC Cards](https://github.com/CMPUT301W24T22/QR-Dasher/wiki/Project-Description-CRC-cards)
 + [Sprint Planning and Reviews]
