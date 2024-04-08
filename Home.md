@@ -32,7 +32,7 @@
 
 
 ## Project Part 4 -- Full Checkpoint
-+ [Code Base of Prototype]
++ [Code Base of Prototype](https://github.com/CMPUT301W24T22/QR-Dasher)
 + [Code Documentation]
 + [Test Cases]
 + [Product Backlog]
