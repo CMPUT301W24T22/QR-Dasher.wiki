@@ -20,10 +20,10 @@
 
 
 ## Project Part 3 -- Half-Way Checkpoint
-+ [Code Base of Prototype]
++ [Code Base of Prototype](https://github.com/CMPUT301W24T22/QR-Dasher)
 + [Code Documentation]
 + [Test Cases]
-+ [Product Backlog]
++ [Product Backlog](https://github.com/orgs/CMPUT301W24T22/projects/3)
 + [Storyboard Sequences]
 + [User Interface Mockups]
 + [Object-Oriented Design(UML)](https://github.com/CMPUT301W24T22/QR-Dasher/blob/main/doc/UML%20Diagram%20Part%203.jpg)
