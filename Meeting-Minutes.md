@@ -174,7 +174,7 @@ Discussion:
 Last In lab meeting with the TA all group members updated the TA on what work they have done since the last meeting, and what all user stories are left in the project and got feedback.
 
 Goals:
-To complete the project by the weekend and scheduled a demo with the TA before the actual project demo in front of the professors so that we can practice the demo. 
+To complete the project (Specifically the maps and guest functionalities as well as adding max attendees and real time attendance tracking) by the weekend and scheduled a demo with the TA before the actual project demo in front of the professors so that we can practice the demo. 
 
 
 # April 4, 2024 - Online meeting
@@ -189,8 +189,7 @@ Discussion:
 Discussed that everyone start working on Unit and Intent tests and add JavaDocs for the classes and methods that you are working on.
 
 Goals:
-After completing you User Stories, resolve the conflicts and merge the code into main. 
-
+Merge everyone's branches into main and resolve ant merge conflicts.
 
 
 # April 7, 2024 - Online Meeting
@@ -203,7 +202,7 @@ Member attendance (github usernames):
 - [x] rishabh2727
 
 Discussion:
-Merged the final changes into main. Tested all the user stories of the project and made sure everything is working as expected. Fixed few minor issues that we noticed.
+Merged the final changes into main. Tested all the user stories of the project and made sure everything is working as expected. Fixed few minor issues that we noticed. Worked on documentation for the app, such as User Interface Mockups, UML Diagram and CRC Cards.
 
 Goals:
 Complete the test and UML by today and prepare the backup demo video.
@@ -238,7 +237,7 @@ Complete the test and UML by today and prepare the backup demo video.
 `Admin (all classes) > Sai`
 `UML > Sai`
 
-`CRC cards > jaspreet`
+`CRC cards > jaspreet, Sai` 
 `Storyboard, User interface > Jassidak, Rishabh`
 `Remaining user stories:`
 
