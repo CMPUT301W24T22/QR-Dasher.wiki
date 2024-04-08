@@ -2,9 +2,14 @@
 ## User
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Store Name |  |
-| Store User Location | Map |
-| Connected to firebase database |  |
+| Store Name | ScanQR |
+| Store Email | Event |
+| Store Details | HomePage |
+| Store List of events created | CreateEventOrganizer |
+| Store List of events joined and signed up | EventSignUpPage |
+| Store User Location | AdminUserList |
+|  | AdminUserProfile |
+|  | EventDetails |
 
 ## AttendeeProfile
 | Responsibilities | Collaborators |
